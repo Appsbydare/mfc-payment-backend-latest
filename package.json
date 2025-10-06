@@ -9,7 +9,7 @@
     "dev": "nodemon dist/index.js"
   },
   "engines": {
-    "node": "18.x"
+    "node": "22.x"
   },
   "keywords": ["mfc", "payment", "api", "backend"],
   "author": "MFC Development Team",
