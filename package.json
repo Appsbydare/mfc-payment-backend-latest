@@ -1,0 +1,17 @@
+{
+  "name": "mfc-payment-backend",
+  "version": "1.0.0",
+  "description": "MFC Payment System Backend API",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "echo \"Already compiled - use npm start to run\"",
+    "start": "node dist/index.js",
+    "dev": "nodemon dist/index.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": ["mfc", "payment", "api", "backend"],
+  "author": "MFC Development Team",
+  "license": "MIT"
+}
